@@ -15,7 +15,7 @@ import {
 
 export function Header() {
    return (
-      <header className="border-b border-gray-100 bg-white sticky top-0 z-50 mb-8">
+      <header className="border-b border-gray-100 bg-white sticky top-0 z-50">
          <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
             <div className="flex items-center gap-8">
                <div className="flex items-center gap-2">
