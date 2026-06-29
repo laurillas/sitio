@@ -30,24 +30,88 @@ export function Header() {
                            Sistemas
                         </NavigationMenuTrigger>
                         <NavigationMenuContent>
-                           <NavigationMenuLink className="hover:text-red-600">Link</NavigationMenuLink>
-                           <NavigationMenuLink className="hover:text-red-600">Link</NavigationMenuLink>
-                           <NavigationMenuLink className="hover:text-red-600">Link</NavigationMenuLink>
+                           <ul className="w-64">
+                              <li>
+                                 <NavigationMenuLink className="hover:text-red-600">Gestión Documental</NavigationMenuLink>
+                              </li>
+                              <li>
+                                 <NavigationMenuLink className="hover:text-red-600">XICOM</NavigationMenuLink>
+                              </li>
+                              <li>
+                                 <NavigationMenuLink className="hover:text-red-600">Distra</NavigationMenuLink>
+                              </li>
+                              <li>
+                                 <NavigationMenuLink className="hover:text-red-600">XIGEC</NavigationMenuLink>
+                              </li>
+                              <li>
+                                 <NavigationMenuLink className="hover:text-red-600">Contol de acceso</NavigationMenuLink>
+                              </li>
+                              <li>
+                                 <NavigationMenuLink className="hover:text-red-600">Planificación de acceso</NavigationMenuLink>
+                              </li>
+                              <li>
+                                 <NavigationMenuLink className="hover:text-red-600">SIGAP</NavigationMenuLink>
+                              </li>
+                              <li>
+                                 <NavigationMenuLink className="hover:text-red-600">Arkheia</NavigationMenuLink>
+                              </li>
+                              <li>
+                                 <NavigationMenuLink className="hover:text-red-600">SIPAC</NavigationMenuLink>
+                              </li>
+                              <li>
+                                 <NavigationMenuLink className="hover:text-red-600">Encuesta</NavigationMenuLink>
+                              </li>
+                              <li>
+                                 <NavigationMenuLink className="hover:text-red-600">GRAFANA</NavigationMenuLink>
+                              </li>
+                              <li>
+                                 <NavigationMenuLink className="hover:text-red-600">Candidatura</NavigationMenuLink>
+                              </li>
+                              <li>
+                                 <NavigationMenuLink className="hover:text-red-600">SICOM</NavigationMenuLink>
+                              </li>
+                              <li>
+                                 <NavigationMenuLink className="hover:text-red-600">Gema</NavigationMenuLink>
+                              </li>
+                           </ul>
                         </NavigationMenuContent>
                      </NavigationMenuItem>
                      <NavigationMenuItem>
-                        <NavigationMenuLink href="/news" className="hover:text-red-600">Noticias</NavigationMenuLink>
+                        <NavigationMenuLink className="hover:text-red-600" asChild>
+                           <Link href="/news">Noticias</Link>
+                        </NavigationMenuLink>
                      </NavigationMenuItem>
                      <NavigationMenuItem>
                         <NavigationMenuTrigger className="hover:text-red-600">
                            Conócenos
                         </NavigationMenuTrigger>
                         <NavigationMenuContent>
-                           <NavigationMenuLink href="/about" className="hover:text-red-600">El PCC</NavigationMenuLink>
-                           <NavigationMenuLink className="hover:text-red-600">Historia del PCC</NavigationMenuLink>
-                           <NavigationMenuLink className="hover:text-red-600">Organismos Superiores de
-                              Dirección</NavigationMenuLink>
-                           <NavigationMenuLink className="hover:text-red-600">Directorio del PCC</NavigationMenuLink>
+                           <ul className="w-64">
+                              <li>
+                                 <NavigationMenuLink href="/about" className="hover:text-red-600" asChild>
+                                    <Link href="/about">El PCC</Link>
+                                 </NavigationMenuLink>
+                              </li>
+                              <li>
+                                 <NavigationMenuLink className="hover:text-red-600" asChild>
+                                    <Link href="/">Historia del PCC</Link>
+                                 </NavigationMenuLink>
+                              </li>
+                              <li>
+                                 <NavigationMenuLink className="hover:text-red-600" asChild>
+                                    <Link href="/">
+                                       Organismos Superiores de Dirección
+                                    </Link>
+                                 </NavigationMenuLink>
+                              </li>
+                              <li>
+                                 <NavigationMenuLink className="hover:text-red-600" asChild>
+                                    <Link href="/">
+                                       Directorio del PCC
+                                    </Link>
+                                 </NavigationMenuLink>
+                              </li>
+                           </ul>
                         </NavigationMenuContent>
                      </NavigationMenuItem>
                   </NavigationMenuList>
